@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://ssam-pick.co.kr/sitemap.xml
 Sitemap: https://ssam-pick.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:f67f12f8ec90306acd42ceef10b9acd1d2a879e5975f7beb220b0ef1e30c8e9c:NL+/hHI9BCi+CkEzk7qTug==
